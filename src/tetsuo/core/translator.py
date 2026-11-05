@@ -131,7 +131,7 @@ def run_with_sanitizers(source_or_binary: Path, input_data: str = "") -> Sanitiz
                     instrumented=True,
                     passed=False,
                     diagnoses=[],
-                    raw_output="Timeout excedido durante la ejecución."
+                    raw_output="Se superó el tiempo límite durante la ejecución."
                 )
             raw_err = res_aislado.stderr + "\n" + res_aislado.stdout
             diagnoses = parse_sanitizer_output(raw_err)
@@ -174,5 +174,5 @@ def run_with_sanitizers(source_or_binary: Path, input_data: str = "") -> Sanitiz
                 instrumented=True,
                 passed=False,
                 diagnoses=[],
-                raw_output="Timeout excedido durante la ejecución."
+                raw_output="Se superó el tiempo límite durante la ejecución."
             )

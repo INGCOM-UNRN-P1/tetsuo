@@ -21,7 +21,7 @@ CATALOGO_ERRORES = {
     "heap-buffer-overflow": (
         "Desbordamiento de Búfer en el Heap",
         "Tu programa intentó leer o escribir bytes fuera del bloque de memoria dinámica asignado con malloc/calloc.",
-        "Verificá los límites de tus bucles al recorrer arrays en Heap y asegurate de multiplicar por sizeof(tipo) al allocar."
+        "Verificá los límites de tus lazos al recorrer arrays en Heap y asegurate de multiplicar por sizeof(tipo) al allocar."
     ),
     "stack-buffer-overflow": (
         "Desbordamiento de Búfer en la Pila (Stack)",
